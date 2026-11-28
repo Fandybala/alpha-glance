@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alpha Glance — Binance watchlist for Even G2</title>
+    <style>
+      body { margin: 0; font-family: system-ui, sans-serif; background: #0b0f0c; color: #c8f7c5; }
+      main { max-width: 640px; margin: 0 auto; padding: 16px; }
+      h1 { font-size: 20px; margin: 0 0 4px; }
+      p.sub { margin: 0 0 16px; color: #7fae7c; font-size: 13px; }
+      #glasses { width: 576px; max-width: 100%; aspect-ratio: 2 / 1; border: 1px solid #2c4a2c;
+                 background: #04150a; color: #39ff6a; padding: 12px; box-sizing: border-box;
+                 font-family: ui-monospace, monospace; white-space: pre-wrap; font-size: 15px; overflow: hidden; }
+      #log { margin-top: 12px; font-size: 12px; color: #7fae7c; white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Alpha Glance</h1>
+      <p class="sub">Live Binance watchlist on your Even G2 glasses. Pick a coin on the glasses to open its glance card; prices refresh every 30 seconds. This panel mirrors what the glasses show.</p>
+      <div id="glasses">Starting…</div>
+      <div id="log"></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
